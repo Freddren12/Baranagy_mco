@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Barangay Tambongan Community Portal",
+  "short_name": "Tambongan",
+  "description": "Community services portal for Barangay Tambongan, Gandara, Samar.",
+  "lang": "en-PH",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#f7f5ef",
+  "theme_color": "#10372c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
